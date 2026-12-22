@@ -1,0 +1,12 @@
+{
+  "name": "craftex-media",
+  "version": "1.0.0",
+  "description": "Craftex Media: AI videos from an idea, video editing and AI enhancement. Real prices, video scripts and order links, directly in Gemini CLI.",
+  "mcpServers": {
+    "craftex-media": {
+      "httpUrl": "https://master.craftex-media.de/mcp/public",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
